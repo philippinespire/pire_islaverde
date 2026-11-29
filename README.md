@@ -1,4 +1,6 @@
-<img width="500" height="331" alt="500px-Verde_island_Batangas2" src="https://github.com/user-attachments/assets/42840d84-ea72-49c1-8574-fd1bf7216f15" />
+<p align="center">
+  <img width="500" height="331" alt="500px-Verde_island_Batangas2" src="https://github.com/user-attachments/assets/42840d84-ea72-49c1-8574-fd1bf7216f15" />
+</p>
 
 # Isla Verde lcWGS
 Analysis of low-coverage whole genome sequencing data for three coral reef species, _Parupeneus barberinus_ (Pbb), _Pseudanthias squamipinnis_ (Psq), and _Pomacentrus brachialis_ (Pba) collected from Isla Verde, Philippines. This repository accompanies the manuscript submitted to The Philippine Journal of Fisheries, entitled "Winners and losers among coral reef fishes in Isla Verde, Philippines, after more than a century of environmental and anthropogenic change"
