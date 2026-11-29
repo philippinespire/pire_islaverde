@@ -21,7 +21,7 @@ Information on the GEOME repository for the three species is as follows:
 
 ## Bioinformatics Pipeline
 
-###drag & drop image of overview for Bioinformatics
+<img width="600" height="338" alt="IslaVerdeBioinformatics" src="https://github.com/user-attachments/assets/c253f66a-ba02-48f4-9a14-0fcbf62a034c" />
 
 The general process followed for analyzing the 3 species are summarized above.
 
