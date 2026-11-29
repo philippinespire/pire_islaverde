@@ -39,7 +39,7 @@ Information on the GEOME repository for the three coral reef species included in
 
 ---
 
-## Bioinformatics Pipeline
+# Bioinformatics Pipeline
 <p align="center">
   <img width="600" height="338" alt="IslaVerdeBioinformatics" src="https://github.com/user-attachments/assets/c253f66a-ba02-48f4-9a14-0fcbf62a034c" />
 </p>
@@ -86,7 +86,7 @@ After the "all SNPs" dataset was ran, the same analyses were done for the neutra
 
 ---
 
-## Figures & Plots
+# Figures & Plots
 
 Figures and plots were created using the following R.scripts:
 
