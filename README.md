@@ -2,13 +2,31 @@
   <img width="500" height="331" alt="500px-Verde_island_Batangas2" src="https://github.com/user-attachments/assets/42840d84-ea72-49c1-8574-fd1bf7216f15" />
 </p>
 
-# Isla Verde lcWGS
-Analysis of low-coverage whole genome sequencing data for three coral reef species, _Parupeneus barberinus_ (Pbb), _Pseudanthias squamipinnis_ (Psq), and _Pomacentrus brachialis_ (Pba) collected from Isla Verde, Philippines. This repository accompanies the manuscript submitted to The Philippine Journal of Fisheries, entitled "Winners and losers among coral reef fishes in Isla Verde, Philippines, after more than a century of environmental and anthropogenic change"
+# "Winners and losers among coral reef fishes in Isla Verde, Philippines, after more than a century of environmental and anthropogenic change"
+
+Analysis of low-coverage whole genome sequencing data for three coral reef species, _Parupeneus barberinus_ (Pbb), _Pseudanthias squamipinnis_ (Psq), and _Pomacentrus brachialis_ (Pba) collected from Isla Verde, Philippines. This repository accompanies the manuscript submitted to The Philippine Journal of Fisheries.
+
+
+# Content
+
+This page summarizes the approach taken for processing low-coverage whole-genome squences for USS _Albatross_ and Contemporary samples. This repository can be found in the ODU HPC Repository:
+
 ```
 /archive/carpenterlab/pire/pire_islaverde
 ```
 
-Information on the GEOME repository for the three species is as follows:
+Descriptions of each folder in this repository are as follows:
+
+pire_islaverde/
+├── README.md
+├── Plots/
+│   ├── DiversityVerde.R    #creates a plot showing diversity metrics (pi & theta for all snps & neutral SNPS) for 3 species              
+│   └── 
+
+
+# Open source data
+
+Information on the GEOME repository for the three coral reef species included in this study is as follows:
 
 | Species | GEOME Expedition Name	| GEOME Expedition GUID	| NCBI Project Title| NCBI Bioproject Accession Number |
 |---|---|---|---|---|---|---|
