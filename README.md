@@ -22,9 +22,9 @@ Information on the GEOME repository for the three species is as follows:
 ---
 
 ## Bioinformatics Pipeline
-
-<img width="600" height="338" alt="IslaVerdeBioinformatics" src="https://github.com/user-attachments/assets/c253f66a-ba02-48f4-9a14-0fcbf62a034c" />
-
+<p align="center">
+  <img width="600" height="338" alt="IslaVerdeBioinformatics" src="https://github.com/user-attachments/assets/c253f66a-ba02-48f4-9a14-0fcbf62a034c" />
+</p>
 The general process followed for analyzing the 3 species are summarized above.
 
 _De novo_ genome assembly only proceeded for _Ps. squamipinnis_ since assembled genomes were available for _Pa. barberinus_ and _Po. brachialis_ from Iridian.
