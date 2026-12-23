@@ -74,13 +74,18 @@ First, Contemporary sequences were trimmed based on the average length of Albatr
 
 ## 5. Genotyping and Population Genomics Analyses
 
-This step ran ANGSD for genotypes then calculated diversity on snps and ran a PCA using the [nf-angsd-diversity pipeline](link). LD pruning, admixture, and FST are ran.
+This step ran ANGSD for genotypes then calculated diversity on snps and ran a PCA using the [nf-angsd-diversity pipeline](link). LD pruning, admixture, and temporal Ne were also analyzed. Results presented are for neutral LD-pruned SNPs.
 
-After the "all SNPs" dataset was ran, the same analyses were done for the neutral SNP dataset. Neutral SNPs were identified using the [nf-angsd-selection pipeline](link), which is the same as the nf-angsd-diversity pipeline, but applied to the putatively neutral SNPs, including monomorphic sites.
+FST, genetic diversity and genome-wide and at neutral loci was determined.
 
 ---
 
 # Figures & Plots
 
-Figures and plots were created using the following R.scripts:
+The map was created using the R script:
+
+Figures and plots for Admixture and PCA were created automatically in the nf pipeline.
+
+The figure for genetic diversity was created using the R script:
+
 
