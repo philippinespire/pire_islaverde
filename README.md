@@ -4,7 +4,9 @@
 
 # _"Winners and losers among coral reef fishes in Isla Verde, Philippines, after more than a century of environmental and anthropogenic change"_
 
-Analysis of low-coverage whole genome sequencing data for three coral reef species, _Parupeneus barberinus_ (Pbb), _Pseudanthias squamipinnis_ (Psq), and _Pomacentrus brachialis_ (Pba) collected from Isla Verde, Philippines. This repository accompanies the manuscript submitted to The Philippine Journal of Fisheries.
+Analysis of low-coverage whole genome sequencing data for three coral reef species, _Parupeneus barberinus_ (Pa. barberinus/Pbb), _Pseudanthias cheirospilos_ (Ps. cheirospilos/Psq), and _Pomacentrus brachialis_ (Po. brachialis/Pba) collected from Isla Verde, Philippines. This repository accompanies the manuscript submitted to The Philippine Journal of Fisheries.
+
+One of the species in this study was previously _Ps. squamipinnis_ but following Kuiter (2004) and Heemstra and Heemstra (2022), records of _Ps. squamipinnis_ oustide of the western Indian Ocean have been assigned to _Ps. cheirospilos_, previously a synonym of _Ps. squamipinnis_.
 
 
 # Content
@@ -14,14 +16,6 @@ This page summarizes the approach taken for processing low-coverage whole-genome
 ```
 /archive/carpenterlab/pire/pire_islaverde
 ```
-
-Descriptions of each folder in this repository are as follows:
-
-pire_islaverde/
-├── README.md
-├── Plots/
-│   ├── DiversityVerde.R    #creates a plot showing diversity metrics (pi & theta for all snps & neutral SNPS) for 3 species              
-│   └── 
 
 
 # Open source data
@@ -45,12 +39,12 @@ Information on the GEOME repository for the three coral reef species included in
 </p>
 The general process followed for analyzing the 3 species are summarized above.
 
-_De novo_ genome assembly only proceeded for _Ps. squamipinnis_ since assembled genomes were available for _Pa. barberinus_ and _Po. brachialis_ from Iridian.
+_De novo_ genome assembly only proceeded for _Ps. cheirospilos_ since assembled genomes were available for _Pa. barberinus_ and _Po. brachialis_ from Iridian.
 
 Steps 1 and 2 are summarized below. For steps 3 to 5, custom nextflow pipelines were written for the Old Dominion University (ODU) High Performance Computing Cluster (HPC). GitHub documentation for each species are found below:
 |Species| Nextflow Pipeline Github Page|
 | _Pa. barberinus_ | [pire_parupeneus_barberinus_lcwgs_nf](https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs/tree/main/xxx)|
-| _Ps. squamipinnis_ | [pire_pseudanthias_squamipinnis_lcwgs_nf](https://github.com/philippinespire/pire_pseudanthias_squamipinnis_lcwgs/tree/main/2nd_sequencing_run)|
+| _Ps. cheirospilos_ | [pire_pseudanthias_squamipinnis_lcwgs_nf](https://github.com/philippinespire/pire_pseudanthias_squamipinnis_lcwgs/tree/main/2nd_sequencing_run)|
 | _Po. brachialis_ | [pire_pomacentrus_brachialis_lcwgs_nf](https://github.com/philippinespire/pire_pomacentrus_brachialis_lcwgs/tree/main/2nd_sequencing_run)|
 
 ## 1. Pre-Processing
